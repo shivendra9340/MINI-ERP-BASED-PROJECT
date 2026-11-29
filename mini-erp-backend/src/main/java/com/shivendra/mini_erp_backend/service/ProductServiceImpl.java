@@ -220,4 +220,17 @@ public class ProductServiceImpl implements ProductService {
 
         productRepository.delete(product);
     }
+
+    @Override
+    public void updateProduct(Long id) {
+
+            Product product = productRepository.findById(id)
+                    .orElseThrow(() ->
+                            new ResourceNotFoundException(
+                                    "Product not found with id: " + id
+                            )
+                    );
+
+            productRepository.update(product);
+    }
 }

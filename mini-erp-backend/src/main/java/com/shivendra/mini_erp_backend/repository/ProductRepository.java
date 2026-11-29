@@ -14,4 +14,6 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
             String productCode,
             Pageable pageable
     );
+
+    void update(Product product);
 }
