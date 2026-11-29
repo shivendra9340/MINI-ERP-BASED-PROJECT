@@ -15,7 +15,9 @@ public class MiniErpBackendApplication {
            System.out.println(z);
 
 		int i=10
-			System.out.println(i);
+			int j=100;
+		int result = int i/int j;
+			System.out.println(result);
 
 	}
 
