@@ -8,6 +8,7 @@ public class MiniErpBackendApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(MiniErpBackendApplication.class, args);
+		System.out.println("Hello Ojha");
 
 	}
 
