@@ -24,6 +24,9 @@ public class MiniErpBackendApplication {
 
 		//here im suing write a comment for testing only
 
+			int im=1;
+			System.out.println(im);
+
 	}
 
 }
