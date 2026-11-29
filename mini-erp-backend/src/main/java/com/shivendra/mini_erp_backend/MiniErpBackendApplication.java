@@ -27,6 +27,8 @@ public class MiniErpBackendApplication {
 			int imt=1;
 			System.out.println(imt);
 
+		System.out.println("Hello Ojha");
+
 	}
 
 }
