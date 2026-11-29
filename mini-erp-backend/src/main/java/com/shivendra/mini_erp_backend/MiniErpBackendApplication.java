@@ -19,6 +19,8 @@ public class MiniErpBackendApplication {
 		int result = int i/int j;
 			System.out.println(result);
 
+		//here im suing write a comment for testing only
+
 	}
 
 }
