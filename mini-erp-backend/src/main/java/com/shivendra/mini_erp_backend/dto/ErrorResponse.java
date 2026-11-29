@@ -21,4 +21,6 @@ public class ErrorResponse {
     private String path;
 
     private String name;
+
+    Private string email;
 }
