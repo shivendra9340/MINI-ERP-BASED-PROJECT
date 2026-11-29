@@ -14,13 +14,13 @@ public class MiniErpBackendApplication {
              int z=i+j;
            System.out.println(z);
 
-		     int i=10;
-			int j=100;
-		int result = int i/int j;
+		     int k=10;
+			int l=100;
+		int result = k/l;
 			System.out.println(result);
 
-			int im=1;
-			System.out.println(im);
+			int jk=1;
+			System.out.println(jk);
 
 		//here im suing write a comment for testing only
 
