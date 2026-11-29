@@ -7,6 +7,7 @@ import com.shivendra.mini_erp_backend.dto.UpdateProductRequest;
 import org.springframework.data.domain.Page;
 import org.springframework.transaction.annotation.Transactional;
 
+@Service
 public interface ProductService {
 
     ProductResponse createProduct(CreateProductRequest request);
