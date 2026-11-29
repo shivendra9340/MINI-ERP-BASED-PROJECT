@@ -19,4 +19,8 @@ public class ErrorResponse {
     private String message;
 
     private String path;
+
+    Private String localDate;
+
+    Private String name;
 }
