@@ -31,4 +31,5 @@ public interface ProductService {
             UpdateProductRequest request
     );
     void deleteProduct(Long id);
+    void updateProduct(Long id);
 }
